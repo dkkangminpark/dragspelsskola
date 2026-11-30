@@ -82,7 +82,8 @@ header a {
     position: relative;
 }
 
-nav a::after { /* Beredd att förklara det här "I CSS är: :after ett pseudo-element som skapar ett virtuellt underordnat element omedelbart efter det valda elementets faktiska innehåll." */
+nav a::after {
+    /* Beredd att förklara det här "I CSS är: :after ett pseudo-element som skapar ett virtuellt underordnat element omedelbart efter det valda elementets faktiska innehåll." */
     content: "";
     position: absolute;
     width: 0;
@@ -193,9 +194,22 @@ div .noGap {
         justify-self: left;
     }
 
-    .bookGrid, .presentationGrid {
-        grid-template-columns: repeat(2, 1fr);
+    .bookGrid {
+        margin-left: 3vw;
+        margin-right: 3vw;
+        gap: 1vw;
+
+        .bookGridItem {
+            grid-template-rows: 100px 1fr auto;
+
+        }
     }
+
+    .bookGrid,
+    .presentationGrid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
 
     .footerGrid {
         grid-template-columns: repeat(3, 1fr);
