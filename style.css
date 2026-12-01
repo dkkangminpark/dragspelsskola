@@ -153,8 +153,16 @@ div .noGap {
     background-color: #9ca0b0;
 
     .imgBox {
-        aspect-ratio: auto;
         padding: 0%;
+
+        img {
+            object-fit:contain;
+        }
+
+    }
+
+    .bookText {
+        justify-self: center;
     }
 }
 
@@ -189,7 +197,7 @@ div .noGap {
     padding-bottom: 30px;
 }
 
-@media (min-width:600px) {
+@media (min-width: 300px) {
     #maintitle {
         justify-self: left;
     }
@@ -207,7 +215,7 @@ div .noGap {
 
     .bookGrid,
     .presentationGrid {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 
 
@@ -219,6 +227,13 @@ div .noGap {
         grid-template-columns: repeat(5, 1fr);
         font-size: 1.5em;
         justify-items: center;
+    }
+}
+
+@media (min-width:800px) {
+    .bookGrid,
+    .presentationGrid {
+        grid-template-columns: repeat(4, 1fr);
     }
 }
 
