@@ -63,7 +63,7 @@ footer {
 }
 
 nav {
-    padding: 5%;
+    padding: 2%;
     display: grid;
     gap: 20px;
     border-radius: 20px;
@@ -121,6 +121,7 @@ div .noGap {
 }
 
 .gridItem {
+    grid-template-columns: 1fr;
     display: grid;
     padding: 5%;
     gap: 10px;
@@ -145,25 +146,37 @@ div .noGap {
     }
 }
 
-.bookGrid .bookGridItem {
-    display: grid;
-    padding: 5%;
-    gap: 10px;
-    border-radius: 20px;
-    background-color: #9ca0b0;
+.lineBorderBottom {
+    padding-bottom: 1%;
+    border-bottom: 3px solid black;
+}
 
-    .imgBox {
-        padding: 0%;
+.bookGrid {
+    .bookGridItem {
+        display: grid;
+        padding: 5%;
+        gap: 10px;
+        border-radius: 20px;
+        background-color: #9ca0b0;
+        grid-template-rows: 100px 1fr 1fr;
 
-        img {
-            object-fit:contain;
+        .imgBox {
+            align-self: start;
+            padding: 0%;
+
+            img {
+                object-fit: contain;
+            }
         }
 
+        .bookText {
+            justify-self: start;
+        }
     }
+}
 
-    .bookText {
-        justify-self: center;
-    }
+.pGIRS {
+    align-content: start;
 }
 
 .footerGrid .footerGridItem {
@@ -203,24 +216,9 @@ div .noGap {
     }
 
     .bookGrid {
-        margin-left: 3vw;
-        margin-right: 3vw;
+        padding-left: 3vw;
+        padding-right: 3vw;
         gap: 1vw;
-
-        .bookGridItem {
-            grid-template-rows: 100px 1fr auto;
-
-        }
-    }
-
-    .bookGrid,
-    .presentationGrid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-
-    .footerGrid {
-        grid-template-columns: repeat(3, 1fr);
     }
 
     nav {
@@ -231,9 +229,11 @@ div .noGap {
 }
 
 @media (min-width:800px) {
+
     .bookGrid,
-    .presentationGrid {
-        grid-template-columns: repeat(4, 1fr);
+    .presentationGrid,
+    .downloadGrid {
+        grid-template-columns: repeat(5, 1fr);
     }
 }
 
