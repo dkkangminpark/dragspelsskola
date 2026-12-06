@@ -3,13 +3,19 @@ function toggleHidden(selector) {
 }
 
 function toggleSH(button) {
-  const presentationGrid = button.nextElementSibling;
+  const next = button.nextElementSibling;
 
-  presentationGrid.classList.toggle("hidden");
+  next.classList.toggle("hidden");
 
-  if (presentationGrid.classList.contains("hidden")) {
+  if (next.classList.contains("hidden")) {
     button.textContent = "Visa";
   } else {
     button.textContent = "Dölj";
   }
+}
+
+function toggleNext(button) {
+  const next = button.nextElementSibling;
+
+  next.classList.toggle("hidden");
 }

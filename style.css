@@ -48,6 +48,23 @@ img {
     align-self: center;
 }
 
+button {
+    border: 1px solid black;
+    padding: 0.3em;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    border-radius: 15px;
+    background-color: transparent;
+}
+
+button:hover {
+    background-color: #bcc0cc;
+}
+
+button:active {
+    scale: 0.9;
+}
+
 header,
 main,
 nav,
@@ -154,11 +171,12 @@ div .noGap {
 .bookGrid {
     .bookGridItem {
         display: grid;
+        align-self: start;
         padding: 5%;
         gap: 10px;
         border-radius: 20px;
         background-color: #9ca0b0;
-        grid-template-rows: 100px 1fr 1fr;
+        grid-template-rows: 100px;
 
         .imgBox {
             align-self: start;
@@ -175,8 +193,53 @@ div .noGap {
     }
 }
 
+.bookContainerTOC {
+    display: grid;
+}
+
+.chapterContainers {
+    border-radius: 20px;
+    background-color: #9ca0b0;
+    padding: 3%;
+}
+
+.cCRS {
+    display:grid;
+}
+
+.songIndex {
+    display: grid;
+    gap: 0 30px;
+
+    div {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        padding: 0.4em 0;
+        border-bottom: 1px solid black;
+    }
+
+    h3 {
+        font-size: 1em;
+    }
+    
+    p {
+        justify-self: end;
+        padding-bottom: 0%;
+    }
+}
+
+.songIndexInfo {
+    text-align: center;
+}
+
 .pGIRS {
     align-content: start;
+}
+
+.presentation {
+    display: grid;
+    gap: 10px;
+    justify-items: start;
 }
 
 .footerGrid .footerGridItem {
@@ -210,7 +273,7 @@ div .noGap {
     padding-bottom: 30px;
 }
 
-@media (min-width: 300px) {
+@media (min-width: 800px) {
     #maintitle {
         justify-self: left;
     }
@@ -226,14 +289,44 @@ div .noGap {
         font-size: 1.5em;
         justify-items: center;
     }
+
+    .bookGrid,
+    .downloadGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .downloadGrid .bookGridItem {
+        grid-template-rows: 90px auto 1fr;
+        align-self: stretch;
+
+        a {
+            align-self: end;
+        }
+    }
+
+    .presentationGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footerGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .songIndex {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
-@media (min-width:800px) {
+@media (min-width:1200px) {
 
     .bookGrid,
     .presentationGrid,
     .downloadGrid {
         grid-template-columns: repeat(5, 1fr);
+    }
+
+    .footerGrid {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
