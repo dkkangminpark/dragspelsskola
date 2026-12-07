@@ -2,11 +2,18 @@ function toggleHidden(selector) {
   document.querySelector(selector).classList.toggle("hidden");
 }
 
-function toggleSH(button) {
+function togglePresentation() {
+  const button = document.querySelector("#presentation button");
   const next = button.nextElementSibling;
 
-  next.classList.toggle("hidden");
-
+  if (window.event.target == button) {   
+    next.classList.toggle("hidden");
+  
+  }
+  else {
+    next.classList.remove("hidden");
+  }
+  
   if (next.classList.contains("hidden")) {
     button.textContent = "Visa";
   } else {
