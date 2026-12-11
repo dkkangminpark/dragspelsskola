@@ -1,28 +1,19 @@
-html {
-    background-color: #dce0e8;
-    scroll-behavior: smooth;
+/* FONTS */
+@font-face {
+    font-family: 'Copperplate Gothic Bold Regular';
+    src: url(/.assets/COPRGTB.woff) format('woff');
+    font-display: swap;
 }
 
+/* BASE ELEMENTS */
 * {
     margin: 0;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
-main {
-    display: grid;
-    gap: 20px;
-}
-
-#maintitle {
-    font-family: 'Copperplate Gothic Bold Regular';
-    font-size: 6vw;
-    justify-self: center;
-}
-
-@font-face {
-    font-family: 'Copperplate Gothic Bold Regular';
-    src: url(/.assets/COPRGTB.woff) format('woff');
-    font-display: swap;
+html {
+    background-color: #dce0e8;
+    scroll-behavior: smooth;
 }
 
 img {
@@ -32,24 +23,8 @@ img {
     object-fit: cover;
 }
 
-.imgBox {
-    aspect-ratio: 1 / 1;
-    overflow: hidden;
-}
-
-.del1o2 img {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-}
-
-.center {
-    justify-self: center;
-    align-self: center;
-}
-
 button {
-    border: 1px solid black;
+    border: 3px solid black;
     padding: 0.3em;
     padding-left: 0.5em;
     padding-right: 0.5em;
@@ -67,6 +42,7 @@ button:active {
     scale: 0.9;
 }
 
+/* PAGE LAYOUT */
 header,
 main,
 nav,
@@ -81,24 +57,30 @@ footer {
     background-color: #eff1f5;
 }
 
+main {
+    display: grid;
+    gap: 20px;
+}
+
+/* HEADER AND NAVIGATION */
+#maintitle {
+    font-family: 'Copperplate Gothic Bold Regular';
+    font-size: 6vw;
+    justify-self: center;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    position: relative;
+}
+
 nav {
     padding: 2%;
     display: grid;
     gap: 20px;
     border-radius: 20px;
     background-color: #9ca0b0;
-
-}
-
-/* nav a:hover {
-    font-weight: 800;
-    color: black;
-} */
-
-header a {
-    text-decoration: none;
-    color: black;
-    position: relative;
 }
 
 nav a::after {
@@ -118,6 +100,7 @@ nav a:hover::after {
     left: 0;
 }
 
+/* UTILITY CLASSES */
 .grid {
     display: grid;
     gap: 10px;
@@ -125,6 +108,12 @@ nav a:hover::after {
 
 div .noGap {
     gap: 0;
+}
+
+.center {
+    text-align: center;
+    justify-self: center;
+    align-self: center;
 }
 
 .italics {
@@ -139,6 +128,25 @@ div .noGap {
     padding-bottom: 0.6em;
 }
 
+/* IMAGES */
+.imgBox {
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.del1o2 img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+#ragnarsimg {
+    border-radius: 10px;
+}
+
+/* COMPONENTS */
+
+/* CARDS */
 .gridItem {
     grid-template-columns: 1fr;
     display: grid;
@@ -170,6 +178,7 @@ div .noGap {
     border-bottom: 3px solid black;
 }
 
+/* BOOKS */
 .bookGrid {
     .bookGridItem {
         display: grid;
@@ -199,16 +208,18 @@ div .noGap {
     display: grid;
 }
 
+/* CHAPTERS */
 .chapterContainers {
     border-radius: 20px;
     background-color: #9ca0b0;
     padding: 3%;
 }
 
-.cCRS {
+.cCRS { /* chapterContainersRagnarSundqvist */
     display: grid;
 }
 
+/* SONG INDEX */
 .songIndex {
     display: grid;
     gap: 0 30px;
@@ -234,16 +245,30 @@ div .noGap {
     text-align: center;
 }
 
-.pGIRS {
-    align-content: start;
-}
-
+/* PRESENTATION */
 .presentation {
     display: grid;
     gap: 10px;
     justify-items: start;
 }
 
+.pGIRS { /* presentationGridItemRagnarSundqvist */
+    align-content: start;
+}
+
+/* DOWNLOAD */
+.downloadTITLE {
+    font-size: 2em;
+    padding-bottom: 5px;
+}
+
+.downloadOBS {
+    padding-top: 15px;
+    font-weight: 700;
+    padding-bottom: 30px;
+}
+
+/* FOOTER */
 .footerGrid .footerGridItem {
     display: grid;
     padding: 5%;
@@ -260,36 +285,23 @@ div .noGap {
     align-self: center;
 }
 
-#ragnarsimg {
-    border-radius: 10px;
-}
-
-.downloadTITLE {
-    font-size: 2em;
-    padding-bottom: 5px;
-}
-
-.downloadOBS {
-    padding-top: 15px;
-    font-weight: 700;
-    padding-bottom: 30px;
-}
+/* MEDIA QUERIES */
 
 @media (min-width: 800px) {
     #maintitle {
         justify-self: left;
     }
 
-    .bookGrid {
-        padding-left: 3vw;
-        padding-right: 3vw;
-        gap: 1vw;
-    }
-
     nav {
         grid-template-columns: repeat(5, 1fr);
         font-size: 1.5em;
         justify-items: center;
+    }
+
+    .bookGrid {
+        padding-left: 3vw;
+        padding-right: 3vw;
+        gap: 1vw;
     }
 
     .bookGrid,
@@ -310,12 +322,12 @@ div .noGap {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .footerGrid {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
     .songIndex {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footerGrid {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
@@ -332,6 +344,7 @@ div .noGap {
     }
 }
 
+/* SPECIAL CASES */
 .hidden {
     display: none;
 }
