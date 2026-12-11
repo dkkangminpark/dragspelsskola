@@ -208,15 +208,57 @@ div .noGap {
     display: grid;
 }
 
-/* CHAPTERS */
-.chapterContainers {
-    border-radius: 20px;
+/* CHAPTERS / CONTAINERS */
+.chapterContainers,
+.materialContainers {
+    border-radius: 10px;
     background-color: #9ca0b0;
     padding: 3%;
 }
 
-.cCRS { /* chapterContainersRagnarSundqvist */
+.materialContainers {
     display: grid;
+    gap: 1em;
+
+    a {
+        text-decoration: none;
+        color: black;
+    }
+}
+
+.cCRS {
+    /* chapterContainersRagnarSundqvist */
+    display: grid;
+}
+
+.material {
+    a, .istForLank {
+        background-color: #dce0e8;
+        padding: 3%;
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    .teorihafte {
+        text-decoration: none;
+        color: black;
+        border: 3px solid black;
+        padding: 0.3em;
+        padding-left: 0.5em;
+        padding-right: 0.5em;
+        border-radius: 10px;
+        background-color: transparent;
+        font-size: 20px;
+        margin: 0.2% 0;
+    }
+
+    .teorihafte:hover {
+        background-color: #bcc0cc;
+    }
+
+    .teorihafte:active {
+        scale: 0.9;
+    }
 }
 
 /* SONG INDEX */
@@ -252,7 +294,8 @@ div .noGap {
     justify-items: start;
 }
 
-.pGIRS { /* presentationGridItemRagnarSundqvist */
+.pGIRS {
+    /* presentationGridItemRagnarSundqvist */
     align-content: start;
 }
 
@@ -328,6 +371,14 @@ div .noGap {
 
     .footerGrid {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .jultomtensverkstadGrid, .ensembleGrid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+
+    .notmaterialkategori {
+        grid-template-columns: repeat(3,1fr);
     }
 }
 
