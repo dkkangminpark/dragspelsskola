@@ -95,9 +95,12 @@ nav a::after {
     transition: width 0.25s ease, left 0.25s ease;
 }
 
-nav a:hover::after {
-    width: 100%;
-    left: 0;
+@media (hover: hover) and (pointer: fine) { /* (hover: hover)=Checks whether the device supports hovering, like a mouse. (pointer: fine)=Checks whether the primary pointer is precise,
+    like a mouse cursor rather than a finger. */
+    nav a:hover::after {
+        width: 100%;
+        left: 0;
+    }
 }
 
 /* UTILITY CLASSES */
