@@ -1,2 +1,4 @@
 RewriteEngine On
+
 RewriteRule ^(material|faq|forfattaren)/?$ index.html [L]
+RewriteRule ^comp/ - [F,L]

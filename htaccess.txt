@@ -1,0 +1,9 @@
+# RewriteRule = Tells Apache to check a URL and potentially rewrite it.
+# ^ = The URL must start here.
+# (material|faq|forfattaren) = Matches either material, faq or forfattaren.
+# | = Means OR.
+# / = Matches a forward slash.
+# ? = Makes the preceding / optional.
+# $ = Marks the end of the URL.
+# index.html = Internally serves index.html if the URL matches.
+# [L] = Stops processing further rewrite rules.
