@@ -1,3 +1,25 @@
+const routeContent = {
+  "/material": "/comp/material.html",
+  "/material/": "/comp/material.html",
+  "/faq": "/comp/faq.html",
+  "/faq/": "/comp/faq.html",
+  "/forfattaren": "/comp/author.html",
+  "/forfattaren/": "/comp/author.html",
+};
+
+document.addEventListener("htmx:configRequest", (event) => {
+  const element = event.detail.elt;
+
+  if (!element.hasAttribute("data-route-content")) {
+    return;
+  }
+
+  const contentUrl = routeContent[window.location.pathname];
+  if (contentUrl) {
+    event.detail.path = contentUrl;
+  }
+});
+
 function toggleHidden(selector) {
   document.querySelector(selector).classList.toggle("hidden");
 }

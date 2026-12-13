@@ -145,6 +145,9 @@ div .noGap {
 }
 
 /* COMPONENTS */
+.roundedCornerPhoto {
+    border-radius: 14px;
+}
 
 /* CARDS */
 .gridItem {
@@ -299,6 +302,16 @@ div .noGap {
     align-content: start;
 }
 
+/* FÖRFATTAREN */
+#forfattarBild {
+    aspect-ratio: auto;
+}
+
+#forfattarGI {
+    text-align: start;
+    align-content: start;
+}
+
 /* DOWNLOAD */
 .downloadTITLE {
     font-size: 2em;
@@ -329,7 +342,6 @@ div .noGap {
 }
 
 /* MEDIA QUERIES */
-
 @media (min-width: 800px) {
     #maintitle {
         justify-self: left;
@@ -379,6 +391,10 @@ div .noGap {
 
     .notmaterialkategori {
         grid-template-columns: repeat(3,1fr);
+    }
+
+    .forfattarGrid {
+        grid-template-columns: repeat(2,1fr);
     }
 }
 
