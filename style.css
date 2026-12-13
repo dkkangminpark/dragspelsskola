@@ -12,8 +12,12 @@
 }
 
 html {
-    background-color: #dce0e8;
+    background-color: #eff1f5;
     scroll-behavior: smooth;
+}
+
+main {
+    background-color: #dce0e8;
 }
 
 img {
@@ -95,7 +99,9 @@ nav a::after {
     transition: width 0.25s ease, left 0.25s ease;
 }
 
-@media (hover: hover) and (pointer: fine) { /* (hover: hover)=Checks whether the device supports hovering, like a mouse. (pointer: fine)=Checks whether the primary pointer is precise,
+@media (hover: hover) and (pointer: fine) {
+
+    /* (hover: hover)=Checks whether the device supports hovering, like a mouse. (pointer: fine)=Checks whether the primary pointer is precise,
     like a mouse cursor rather than a finger. */
     nav a:hover::after {
         width: 100%;
@@ -195,6 +201,28 @@ div .noGap {
         background-color: #9ca0b0;
         grid-template-rows: 100px;
 
+        details {
+            border: 3px solid black;
+            padding: 0.3em;
+            padding-left: 0.5em;
+            padding-right: 0.5em;
+            border-radius: 10px;
+            background-color: transparent;
+            font-size: 1em;
+            margin: 0.2% 0;
+        }
+
+        button {
+            border: 3px solid black;
+            padding: 0.3em;
+            padding-left: 0.5em;
+            padding-right: 0.5em;
+            border-radius: 10px;
+            background-color: transparent;
+            font-size: 1em;
+            margin: 0.2% 0;
+        }
+
         .imgBox {
             align-self: start;
             padding: 0%;
@@ -238,7 +266,9 @@ div .noGap {
 }
 
 .material {
-    a, .istForLank {
+
+    a,
+    .istForLank {
         background-color: #dce0e8;
         padding: 3%;
         border-radius: 10px;
@@ -388,16 +418,17 @@ div .noGap {
         grid-template-columns: repeat(3, 1fr);
     }
 
-    .jultomtensverkstadGrid, .ensembleGrid {
+    .jultomtensverkstadGrid,
+    .ensembleGrid {
         grid-template-columns: repeat(5, 1fr);
     }
 
     .notmaterialkategori {
-        grid-template-columns: repeat(3,1fr);
+        grid-template-columns: repeat(3, 1fr);
     }
 
     .forfattarGrid {
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
