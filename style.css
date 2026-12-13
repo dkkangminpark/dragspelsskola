@@ -435,11 +435,14 @@ div .noGap {
 @media (min-width:1200px) {
 
     .bookGrid,
-    .presentationGrid,
     .downloadGrid {
         grid-template-columns: repeat(5, 1fr);
     }
 
+    .presentationGrid {
+        grid-template-columns: repeat(4,1fr);
+    }
+    
     .footerGrid {
         grid-template-columns: repeat(3, 1fr);
     }
