@@ -330,8 +330,12 @@ div .noGap {
     justify-items: start;
 }
 
-.pGIRS {
-    /* presentationGridItemRagnarSundqvist */
+.presentationGridItem {
+    grid-template-rows: 60px;
+}
+
+.pGI {
+    /* presentationGridItem */
     align-content: start;
 }
 
@@ -440,9 +444,9 @@ div .noGap {
     }
 
     .presentationGrid {
-        grid-template-columns: repeat(4,1fr);
+        grid-template-columns: repeat(4, 1fr);
     }
-    
+
     .footerGrid {
         grid-template-columns: repeat(3, 1fr);
     }
