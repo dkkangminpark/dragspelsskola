@@ -76,7 +76,7 @@ header a {
 }
 
 nav {
-    padding: 2%;
+    padding: 4%;
     display: grid;
     gap: 20px;
     border-radius: 20px;
